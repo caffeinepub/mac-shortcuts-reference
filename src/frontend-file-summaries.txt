@@ -1,0 +1,18 @@
+{
+  "frontend/src/App.tsx": "Main application component with ErrorBoundary wrapper that catches and displays runtime errors gracefully, rendering ShortcutsPage as the main content.",
+  "frontend/src/types/shortcuts.ts": "TypeScript type definitions for Shortcut and ShortcutCategory data structures.",
+  "frontend/src/data/shortcuts.ts": "Comprehensive collection of Mac keyboard shortcuts organized into 8 categories (General, Finder, Safari, Text Editing, Screenshots, Window Management, System, Accessibility).",
+  "frontend/src/hooks/useShortcutSearch.ts": "Custom React hook that filters shortcut categories based on search query, matching against both keys and descriptions using the correct shortcutsData import.",
+  "frontend/src/components/KeyboardKey.tsx": "Component that renders keyboard keys with Mac symbols (⌘, ⌥, ⌃, ⇧) and proper styling, includes null safety for missing key names.",
+  "frontend/src/components/ShortcutCard.tsx": "Card component displaying individual shortcuts with keyboard keys and description, includes null safety for missing shortcut data.",
+  "frontend/src/components/CategorySection.tsx": "Section component that renders a category heading and grid of shortcut cards with null safety checks for missing data.",
+  "frontend/src/components/SearchBar.tsx": "Search input component with search icon that allows users to filter shortcuts in real-time.",
+  "frontend/src/components/Header.tsx": "Sticky header component with keyboard icon and app branding that remains visible during scroll.",
+  "frontend/src/components/Footer.tsx": "Footer component with dynamic year, attribution link to caffeine.ai with UTM tracking, and copyright notice.",
+  "frontend/src/pages/ShortcutsPage.tsx": "Main page component that manages search state, displays filtered shortcut categories, and handles empty search results with clear action.",
+  "frontend/src/index.css": "Global styles with warm orange-coral color palette (avoiding blue/purple), keyboard key styling, and both light/dark mode support using OKLCH colors.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom color tokens, keyboard key colors, Inter font family, and extended theme utilities.",
+  "frontend/src/hooks/useQueries.ts": "Empty file as no backend queries are needed for this static content application.",
+  "frontend/src/main.tsx": "React application entry point that mounts the App component to the DOM root element with proper error handling for missing root.",
+  "frontend/index.html": "HTML entry point with proper meta tags, loading fallback content, and correct module script reference for the React application."
+}

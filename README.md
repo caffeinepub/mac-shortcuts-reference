@@ -1,2 +1,3 @@
-# mac-shortcuts-reference
-Exported from Caffeine project: Mac Shortcuts Reference
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

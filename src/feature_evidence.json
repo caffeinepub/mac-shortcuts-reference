@@ -1,0 +1,29 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-rebuild-and-redeploy-the-application-to-ensure-the-canister-url-https-7qp5r-lqaaa-aaaap-qncea-cai-icp0-io-is-accessible-and-properly-serving-the-mac-keyboard-shortcuts-interface",
+      "featureTitle": "Rebuild and redeploy the application to ensure the canister URL (https://7qp5r-lqaaa-aaaap-qncea-cai.icp0.io) is accessible and properly serving the Mac keyboard shortcuts interface",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx",
+        "frontend/src/components/CategorySection.tsx",
+        "frontend/src/components/KeyboardKey.tsx",
+        "frontend/src/components/ShortcutCard.tsx",
+        "frontend/src/hooks/useShortcutSearch.ts",
+        "frontend/src/pages/ShortcutsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

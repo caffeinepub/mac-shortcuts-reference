@@ -1,0 +1,41 @@
+{
+  "kind": "build_request",
+  "title": "Fix deployment URL accessibility issue",
+  "projectName": "Mac Shortcuts",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-5",
+      "text": "Rebuild and redeploy the application to ensure the canister URL (https://7qp5r-lqaaa-aaaap-qncea-cai.icp0.io) is accessible and properly serving the Mac keyboard shortcuts interface",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-last"
+        ],
+        "quotes": [
+          "this link is not working for me"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The deployed URL loads successfully without errors",
+        "All Mac keyboard shortcuts are displayed correctly by category",
+        "Search functionality works as expected",
+        "The application is accessible from any browser"
+      ]
+    }
+  ],
+  "constraints": [
+    "Preserve all existing features and functionality",
+    "Maintain the current visual design and layout",
+    "Do not modify the shortcuts data structure or categories"
+  ],
+  "nonGoals": [
+    "Adding new features or shortcuts",
+    "Changing the visual theme or styling",
+    "Modifying the search algorithm"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

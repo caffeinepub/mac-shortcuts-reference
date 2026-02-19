@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Web app displaying essential Mac keyboard shortcuts",
+  "architectural_notes": [
+    "Web-based application (not iOS native)"
+  ],
+  "known_issues": [
+    "Deployed URL (https://7qp5r-lqaaa-aaaap-qncea-cai.icp0.io) not accessible - build may be required"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-display-a-comprehensive-collection-of-essential-mac-keyboard-shortcuts-organized-by-category-e-g-general-finder-safari-text-editing-screenshots-window-management",
+      "title": "Display a comprehensive collection of essential Mac keyboard shortcuts organized by category (e.g., General, Finder, Safari, Text Editing, Screenshots, Window Management)",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-include-search-functionality-to-filter-shortcuts-by-keyword-or-description",
+      "title": "Include search functionality to filter shortcuts by keyword or description",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-clean-readable-interface-optimized-for-quick-reference-with-keyboard-symbols-displayed-clearly",
+      "title": "Design a clean, readable interface optimized for quick reference with keyboard symbols displayed clearly",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-modern-professional-visual-theme-with-a-clean-color-palette-and-typography-that-emphasizes-readability",
+      "title": "Apply a modern, professional visual theme with a clean color palette and typography that emphasizes readability",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-rebuild-and-redeploy-the-application-to-ensure-the-canister-url-https-7qp5r-lqaaa-aaaap-qncea-cai-icp0-io-is-accessible-and-properly-serving-the-mac-keyboard-shortcuts-interface",
+      "title": "Rebuild and redeploy the application to ensure the canister URL (https://7qp5r-lqaaa-aaaap-qncea-cai.icp0.io) is accessible and properly serving the Mac keyboard shortcuts interface",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Display essential Mac keyboard shortcuts in a web interface",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Mac Shortcuts",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
